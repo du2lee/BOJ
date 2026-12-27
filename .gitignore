@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# Java / IntelliJ IDEA
+*.class
+.idea/
+*.iml
+out/
+target/
+build/
