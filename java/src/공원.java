@@ -1,5 +1,5 @@
 class Solution {
-
+    // 커밋남기기
     public Boolean checkBoard(String[][] park, int mat, int X, int Y){
         Boolean flag = true;
 
