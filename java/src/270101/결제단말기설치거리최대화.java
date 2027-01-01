@@ -49,8 +49,8 @@ public class 결제단말기설치거리최대화 {
         Arrays.sort(positions);
 
         int len = positions.length;
-        long left = positions[0];
-        long right = (long) positions[len - 1] - left;
+        long left = 1;
+        long right = (long) positions[len - 1] - positions[0];
 
         long answer = 0;
 
